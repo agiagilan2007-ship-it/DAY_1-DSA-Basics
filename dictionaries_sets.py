@@ -5,7 +5,7 @@
 
 # Dictionary stores key-value pairs
 student = {
-    "name": "Sairam",
+    "name": "Bob",
     "age": 25,
     "marks": 88
 }
