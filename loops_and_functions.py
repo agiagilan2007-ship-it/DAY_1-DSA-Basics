@@ -33,6 +33,14 @@ print(find_max([3, 9, 1, 7, 4]))
 
 # -------------------- Practice Exercise --------------------
 # Write a function that takes a list and returns the sum of even numbers only
+def even_sum():
+    nums = [1,2,3,4,5]
+    even_num=[]
+    for n in nums:
+        if (n%2==0):
+            even_num.append(n) #appends the even numbers in the even_num list
+    print(sum(even_num))     # 6  
+even_sum()
 
 
 # ====================== AI PROMPT ======================
