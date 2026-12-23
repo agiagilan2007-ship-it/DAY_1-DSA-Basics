@@ -27,6 +27,10 @@ for num in nums:
 # Print the sum of all numbers
 # Print the largest number
 
+num = [1,23,3,4,5]
+print(sum(num))   #36
+print(max(num))    #23
+
 
 # ====================== AI PROMPT ======================
 # Copy the prompt below and paste it to any AI
