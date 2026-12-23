@@ -27,6 +27,10 @@ print(3 in nums)                # True
 # Create a dictionary of 3 students and their marks
 # Print the student with highest marks
 
+student = [ {"name":"bob","marks":90},{"name":"alice","marks":80},{"name":"richard","marks":70}]
+student_marks = [s['marks'] for s in student]
+print(max(student_marks))            #90
+
 
 # ====================== AI PROMPT ======================
 # Copy the prompt below and paste it to any AI
