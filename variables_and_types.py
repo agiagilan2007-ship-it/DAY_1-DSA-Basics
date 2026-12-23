@@ -13,7 +13,7 @@ print(a // b)   # floor division (removes decimal)
 print(a % 3)    # modulus (gives remainder)
 
 # Strings
-name = "Sairam"
+name = "Bob"
 print(name.upper())     # converts to uppercase
 print(name[0])          # first character (indexing starts from 0)
 print(len(name))        # length of string
@@ -29,6 +29,12 @@ print(type(name))       # <class 'str'>
 # -------------------- Practice Exercise --------------------
 # Create two numbers
 # Print their sum, difference, product and quotient
+a = 10
+b = 20
+print(a+b) #30
+print(a-b) #-10
+print(a*b) #200
+print(a/b) #0.5
 
 
 # ====================== AI PROMPT ======================
